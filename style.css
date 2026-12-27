@@ -1,0 +1,177 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f4f6fb;
+    font-family: Arial, sans-serif;
+}
+
+.sidebar {
+    background: #172554;
+    min-height: 100vh;
+    padding: 25px 18px;
+    color: white;
+}
+
+.sidebar a {
+    display: block;
+    color: #cbd5e1;
+    text-decoration: none;
+    padding: 13px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background: #2563eb;
+    color: white;
+}
+
+.main-content {
+    padding: 30px;
+}
+
+.topbar h2 {
+    font-weight: bold;
+    color: #172554;
+    margin-bottom: 8px;
+}
+
+.topbar p {
+    color: #64748b;
+}
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    border-left: 5px solid #2563eb;
+    height: 100%;
+    transition: 0.3s;
+}
+
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.stat-card h6 {
+    color: #64748b;
+    font-size: 16px;
+}
+
+.stat-card h2 {
+    color: #172554;
+    margin-top: 10px;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.content-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.content-card h4 {
+    color: #172554;
+    font-weight: bold;
+    margin-bottom: 22px;
+}
+
+.form-control,
+.form-select {
+    padding: 11px;
+    border-radius: 7px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+
+label {
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #334155;
+}
+
+.btn {
+    padding: 10px 20px;
+    border-radius: 7px;
+}
+
+.table-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.table-heading h4 {
+    margin-bottom: 0;
+}
+
+.search-box {
+    max-width: 260px;
+}
+
+.table thead th {
+    background: #eff6ff;
+    color: #172554;
+    white-space: nowrap;
+}
+
+
+.table td {
+    vertical-align: middle;
+}
+
+@media (max-width: 767px) {
+
+    .sidebar {
+        min-height: auto;
+        padding: 15px;
+    }
+
+    .sidebar h3 {
+        margin-bottom: 12px;
+    }
+
+    .sidebar a {
+        display: inline-block;
+        margin-bottom: 0;
+    }
+
+    .main-content {
+        padding: 15px;
+    }
+
+    .topbar {
+        margin-top: 15px;
+    }
+
+    .table-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .search-box {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .content-card {
+        padding: 18px;
+    }
+}
